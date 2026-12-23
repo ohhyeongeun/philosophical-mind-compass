@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>철학적 사고 나침반 · Philosophical Mind Compass</title>
+<meta name="description" content="동양과 서양의 철학적 렌즈로 나의 사고 위치, 생각하는 방식, 주고받는 영향을 살펴보는 테스트">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>🧭 철학적 사고 나침반</h1>
+    <p class="sub">Philosophical Mind Compass · 哲學思維羅盤</p>
+    <p>나는 어디에서 생각하는가? 동양과 서양의 철학적 문제들 사이에서
+    나의 사고 위치, 생각하는 방식, 사람들에게 주는 영향과 받는 영향을 살펴봅니다.</p>
+    <p class="note">42문항 · 약 5분 · 정답은 없습니다. 지금의 나와 가장 가까운 쪽을 고르세요.</p>
+  </header>
+
+  <section id="quiz">
+    <div class="progress"><div id="bar"></div></div>
+    <p id="progressText" class="note"></p>
+    <div id="questions"></div>
+    <button id="submitBtn" class="primary">결과 보기</button>
+    <p id="warn" class="warn" role="alert"></p>
+  </section>
+
+  <section id="result" hidden>
+    <h2 id="archName"></h2>
+    <p class="code" id="codeLine"></p>
+    <p id="archDesc"></p>
+    <canvas id="radar" width="360" height="360" aria-label="6축 레이더 차트"></canvas>
+    <h3>나의 사고 위치 (6축)</h3>
+    <div id="axes"></div>
+    <h3>가까운 철학적 렌즈</h3>
+    <p class="note">전통은 국적이나 정체성이 아니라 세상을 보는 렌즈입니다. 친화도는 경향의 표시일 뿐입니다.</p>
+    <div id="traditions"></div>
+    <h3>영향 프로필</h3>
+    <div class="cols">
+      <div><h4>내가 주는 영향</h4><ul id="give"></ul></div>
+      <div><h4>내가 받는 영향</h4><ul id="receive"></ul></div>
+    </div>
+    <h3>강점과 사각지대</h3>
+    <p id="strength"></p>
+    <p id="blind"></p>
+    <div class="actions">
+      <button id="copyBtn" class="primary">결과 복사하기</button>
+      <button id="retryBtn">다시 하기</button>
+    </div>
+    <p id="copied" class="note"></p>
+  </section>
+
+  <footer>
+    <h3>방법론과 한계</h3>
+    <p>이 테스트는 6개 철학적 축(존재↔변화, 직관↔이성, 자아↔관계, 자유↔질서,
+    맥락↔보편, 내면↔실천)에 대한 자기보고 응답을 점수화하고, 유교·도교·불교·
+    분석철학·실존주의·실용주의·스토아·현상학 렌즈와의 친화도를 가중합으로 추정합니다.</p>
+    <p><strong>주의:</strong> 임상·심리 측정 도구가 아니며, MBTI처럼 검증된 성격검사가 아닙니다.
+    동양/서양 전통을 단순화한 교육·성찰용 도구이므로 결과를 정체성으로 고정하지 마세요.
+    응답은 브라우저 밖으로 전송되지 않습니다.</p>
+  </footer>
+</main>
+<script src="scoring.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
